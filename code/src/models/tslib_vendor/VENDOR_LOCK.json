@@ -1,0 +1,58 @@
+{
+  "upstream_repo": "https://github.com/thuml/Time-Series-Library.git",
+  "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+  "files": {
+    "layers/AutoCorrelation.py": {
+      "sha256": "354b44e54bdd39380c9f5c2bfaaf3b967fdbe80dc7998741dbfdfa5d521a040c",
+      "bytes": 6462
+    },
+    "layers/Autoformer_EncDec.py": {
+      "sha256": "48745b4bb647355e9845792a855df9c59fd7df7fcc664c765351fec390c4073e",
+      "bytes": 6831
+    },
+    "layers/Conv_Blocks.py": {
+      "sha256": "16d9f2d9e4fa094dc357901e32beecda9839709bcca02625e6447186933ce4e1",
+      "bytes": 2376
+    },
+    "layers/Embed.py": {
+      "sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35",
+      "bytes": 7012
+    },
+    "layers/SelfAttention_Family.py": {
+      "sha256": "6f6592aed0753e342fc04c01db70528c2eb191eeb067cd5fd4c8d348fddcb794",
+      "bytes": 12001
+    },
+    "layers/Transformer_EncDec.py": {
+      "sha256": "7b26f4459735c341f161011f6bc24b9deb8ecc3bcf61e4f15431998272a44fb4",
+      "bytes": 4929
+    },
+    "models/Autoformer.py": {
+      "sha256": "e7d31b5071e4412bcece030f343450d2ca93932988ee912b95058d9955473810",
+      "bytes": 6815
+    },
+    "models/DLinear.py": {
+      "sha256": "e03acaf97e70c85ea6bda6776b3a62550f84470afa7bc53dffccb6121626e7eb",
+      "bytes": 4501
+    },
+    "models/Informer.py": {
+      "sha256": "95dee85f6c0642dbfeee7736d526f9e20a54b5f5871a7085343b6a8be3cf56d2",
+      "bytes": 6395
+    },
+    "models/PatchTST.py": {
+      "sha256": "29835d4fedddd3cbee26cc60d6a54c04513f5a9ca32e4a0d08de2c9e059084e5",
+      "bytes": 9071
+    },
+    "models/TimesNet.py": {
+      "sha256": "f64c4bed1fd7347090044a0163bd4209c9f9ec1c1b19ceff47842df36b64bba7",
+      "bytes": 8735
+    },
+    "models/Transformer.py": {
+      "sha256": "46ded6c516fd03951bce0a82c3f4245f0247efd01fb5bde775145cfbb6d8435d",
+      "bytes": 5561
+    },
+    "utils/masking.py": {
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+      "bytes": 832
+    }
+  }
+}

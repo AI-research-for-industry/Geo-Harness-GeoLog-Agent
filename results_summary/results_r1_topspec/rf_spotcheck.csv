@@ -1,0 +1,4 @@
+excluded,recipient,fit_wells,train_donors,fit_samples,n,mismatch
+[0],0,28,27,179301,10947,0
+"[0, 1]",0,27,26,168602,10947,0
+"[0, 1]",1,27,26,168602,10699,0

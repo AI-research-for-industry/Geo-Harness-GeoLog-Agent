@@ -1,0 +1,541 @@
+cohort,scenario,model,matrix,fluid,phi_rmse_pp
+dev_exploratory,M100,Autoformer,2.65,0.9,13.585518708982496
+dev_exploratory,M100,Autoformer,2.65,1.03,14.20022201119688
+dev_exploratory,M100,Autoformer,2.65,1.1,14.475149617372175
+dev_exploratory,M100,Autoformer,2.71,0.9,12.923870918280404
+dev_exploratory,M100,Autoformer,2.71,1.03,13.339167844445296
+dev_exploratory,M100,Autoformer,2.71,1.1,13.491947442718825
+dev_exploratory,M100,Autoformer,2.87,0.9,11.052296046943724
+dev_exploratory,M100,Autoformer,2.87,1.03,10.933534259106004
+dev_exploratory,M100,Autoformer,2.87,1.1,10.78430609080197
+dev_exploratory,M100,BiLSTM,2.65,0.9,5.284177241123404
+dev_exploratory,M100,BiLSTM,2.65,1.03,5.38368975801149
+dev_exploratory,M100,BiLSTM,2.65,1.1,5.446244394661841
+dev_exploratory,M100,BiLSTM,2.71,0.9,4.986696529428692
+dev_exploratory,M100,BiLSTM,2.71,1.03,5.061153872351366
+dev_exploratory,M100,BiLSTM,2.71,1.1,5.106629225778223
+dev_exploratory,M100,BiLSTM,2.87,0.9,4.205364898778758
+dev_exploratory,M100,BiLSTM,2.87,1.03,4.23895648391023
+dev_exploratory,M100,BiLSTM,2.87,1.1,4.275088060075286
+dev_exploratory,M100,DLinear,2.65,0.9,7.015423374250637
+dev_exploratory,M100,DLinear,2.65,1.03,7.02324371128265
+dev_exploratory,M100,DLinear,2.65,1.1,6.939623740016213
+dev_exploratory,M100,DLinear,2.71,0.9,6.5899451051759215
+dev_exploratory,M100,DLinear,2.71,1.03,6.4506434189147415
+dev_exploratory,M100,DLinear,2.71,1.1,6.3317844815217565
+dev_exploratory,M100,DLinear,2.87,0.9,5.209123148976865
+dev_exploratory,M100,DLinear,2.87,1.03,5.015061715203515
+dev_exploratory,M100,DLinear,2.87,1.1,5.0024252198806325
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.65,0.9,5.039943778636543
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.65,1.03,5.203173968562866
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.65,1.1,5.289928379422538
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.71,0.9,4.786395288913507
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.71,1.03,4.907998476073934
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.71,1.1,4.960005757134748
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.87,0.9,4.066439073654015
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.87,1.03,4.1126204686315795
+dev_exploratory,M100,FAC-GAN (Choice 2: RF Prior),2.87,1.1,4.153722044451487
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,0.9,4.771118367772321
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.03,4.880633269918116
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.1,4.936893454865679
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,0.9,4.500081831559332
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.03,4.573749709139339
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.1,4.5919225591254555
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,0.9,3.7678270393432474
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.03,3.7536305900955487
+dev_exploratory,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.1,3.7598614934505057
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,0.9,4.729599562841271
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.03,4.835290039110292
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.1,4.902825965165309
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,0.9,4.462867699955771
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.03,4.546606117413729
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.1,4.587889334654054
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,0.9,3.7666658919333313
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.03,3.7988708991975892
+dev_exploratory,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.1,3.823580740858567
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.65,0.9,4.899241412584697
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.65,1.03,4.993879295910293
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.65,1.1,5.025498612258016
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.71,0.9,4.613467739309868
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.71,1.03,4.649427605992686
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.71,1.1,4.6571395919381064
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.87,0.9,3.821194503999583
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.87,1.03,3.789333044469892
+dev_exploratory,M100,FAC-GAN (w/o Adv Loss),2.87,1.1,3.7897178389633495
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.65,0.9,4.6386101655184815
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.65,1.03,4.706185425071673
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.65,1.1,4.761526846583525
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.71,0.9,4.33923013203069
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.71,1.03,4.3944008598487105
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.71,1.1,4.4155123713158435
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.87,0.9,3.6229585343554724
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.87,1.03,3.595073207879583
+dev_exploratory,M100,FAC-GAN (w/o Dilation),2.87,1.1,3.6023604742749065
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.65,0.9,4.873549298190873
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.65,1.03,5.0344382435394035
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.65,1.1,5.112249880761167
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.71,0.9,4.604284932441427
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.71,1.03,4.714646379194205
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.71,1.1,4.75461090421615
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.87,0.9,3.8997443545431585
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.87,1.03,3.8620634032915113
+dev_exploratory,M100,FAC-GAN (w/o Grad Loss),2.87,1.1,3.8425985909141356
+dev_exploratory,M100,GAN,2.65,0.9,4.409934877899999
+dev_exploratory,M100,GAN,2.65,1.03,4.4619828739577985
+dev_exploratory,M100,GAN,2.65,1.1,4.460647097731181
+dev_exploratory,M100,GAN,2.71,0.9,4.125295376589077
+dev_exploratory,M100,GAN,2.71,1.03,4.112589057723684
+dev_exploratory,M100,GAN,2.71,1.1,4.086681818158098
+dev_exploratory,M100,GAN,2.87,0.9,3.3548558851396026
+dev_exploratory,M100,GAN,2.87,1.03,3.3242344876738623
+dev_exploratory,M100,GAN,2.87,1.1,3.3321371329419742
+dev_exploratory,M100,Informer,2.65,0.9,4.858219670702166
+dev_exploratory,M100,Informer,2.65,1.03,4.965332671881249
+dev_exploratory,M100,Informer,2.65,1.1,5.025695192065816
+dev_exploratory,M100,Informer,2.71,0.9,4.566836336404384
+dev_exploratory,M100,Informer,2.71,1.03,4.640708866918185
+dev_exploratory,M100,Informer,2.71,1.1,4.666142606832187
+dev_exploratory,M100,Informer,2.87,0.9,3.8289818902834787
+dev_exploratory,M100,Informer,2.87,1.03,3.7971460690833205
+dev_exploratory,M100,Informer,2.87,1.1,3.7935002395065176
+dev_exploratory,M100,LSTM,2.65,0.9,5.321321405675413
+dev_exploratory,M100,LSTM,2.65,1.03,5.408763945069392
+dev_exploratory,M100,LSTM,2.65,1.1,5.456439927860303
+dev_exploratory,M100,LSTM,2.71,0.9,5.035696705549405
+dev_exploratory,M100,LSTM,2.71,1.03,5.091164989987105
+dev_exploratory,M100,LSTM,2.71,1.1,5.1201329416220025
+dev_exploratory,M100,LSTM,2.87,0.9,4.234899039454611
+dev_exploratory,M100,LSTM,2.87,1.03,4.2344881915784995
+dev_exploratory,M100,LSTM,2.87,1.1,4.256802435693373
+dev_exploratory,M100,PatchTST,2.65,0.9,6.135574758158986
+dev_exploratory,M100,PatchTST,2.65,1.03,6.22979638665731
+dev_exploratory,M100,PatchTST,2.65,1.1,6.2333588699786
+dev_exploratory,M100,PatchTST,2.71,0.9,5.749269774201237
+dev_exploratory,M100,PatchTST,2.71,1.03,5.741917684234213
+dev_exploratory,M100,PatchTST,2.71,1.1,5.7006357200014754
+dev_exploratory,M100,PatchTST,2.87,0.9,4.67819166473657
+dev_exploratory,M100,PatchTST,2.87,1.03,4.621556517801281
+dev_exploratory,M100,PatchTST,2.87,1.1,4.627526684138998
+dev_exploratory,M100,TimesNet,2.65,0.9,5.34422722901139
+dev_exploratory,M100,TimesNet,2.65,1.03,5.527686826520643
+dev_exploratory,M100,TimesNet,2.65,1.1,5.613115870964837
+dev_exploratory,M100,TimesNet,2.71,0.9,5.0864179657535615
+dev_exploratory,M100,TimesNet,2.71,1.03,5.213270666138214
+dev_exploratory,M100,TimesNet,2.71,1.1,5.254540130904428
+dev_exploratory,M100,TimesNet,2.87,0.9,4.333469619831419
+dev_exploratory,M100,TimesNet,2.87,1.03,4.3504155919835075
+dev_exploratory,M100,TimesNet,2.87,1.1,4.372951669088746
+dev_exploratory,M100,Transformer,2.65,0.9,5.161962407311348
+dev_exploratory,M100,Transformer,2.65,1.03,5.27980266393359
+dev_exploratory,M100,Transformer,2.65,1.1,5.316242090995129
+dev_exploratory,M100,Transformer,2.71,0.9,4.857822936665309
+dev_exploratory,M100,Transformer,2.71,1.03,4.901969655069456
+dev_exploratory,M100,Transformer,2.71,1.1,4.889716944654736
+dev_exploratory,M100,Transformer,2.87,0.9,4.0131521821370075
+dev_exploratory,M100,Transformer,2.87,1.03,3.9566371671474414
+dev_exploratory,M100,Transformer,2.87,1.1,3.952301908252526
+dev_exploratory,M50,Autoformer,2.65,0.9,12.736662761512868
+dev_exploratory,M50,Autoformer,2.65,1.03,13.495994867253287
+dev_exploratory,M50,Autoformer,2.65,1.1,13.912945534916137
+dev_exploratory,M50,Autoformer,2.71,0.9,12.19725164584619
+dev_exploratory,M50,Autoformer,2.71,1.03,12.831232282159077
+dev_exploratory,M50,Autoformer,2.71,1.1,13.17080343813609
+dev_exploratory,M50,Autoformer,2.87,0.9,10.779676280524907
+dev_exploratory,M50,Autoformer,2.87,1.03,11.027523388569694
+dev_exploratory,M50,Autoformer,2.87,1.1,11.038358981437494
+dev_exploratory,M50,BiLSTM,2.65,0.9,5.871512587696813
+dev_exploratory,M50,BiLSTM,2.65,1.03,6.070754714360242
+dev_exploratory,M50,BiLSTM,2.65,1.1,6.190222701102472
+dev_exploratory,M50,BiLSTM,2.71,0.9,5.620275168488736
+dev_exploratory,M50,BiLSTM,2.71,1.03,5.787020014007025
+dev_exploratory,M50,BiLSTM,2.71,1.1,5.886722247982815
+dev_exploratory,M50,BiLSTM,2.87,0.9,4.858565426593847
+dev_exploratory,M50,BiLSTM,2.87,1.03,4.901841112217162
+dev_exploratory,M50,BiLSTM,2.87,1.1,4.8953934287679255
+dev_exploratory,M50,DLinear,2.65,0.9,6.935652011626905
+dev_exploratory,M50,DLinear,2.65,1.03,7.129251233086823
+dev_exploratory,M50,DLinear,2.65,1.1,7.18696242797825
+dev_exploratory,M50,DLinear,2.71,0.9,6.659880793242529
+dev_exploratory,M50,DLinear,2.71,1.03,6.746938797105756
+dev_exploratory,M50,DLinear,2.71,1.1,6.786465000990811
+dev_exploratory,M50,DLinear,2.87,0.9,5.57273765567647
+dev_exploratory,M50,DLinear,2.87,1.03,5.582308855643081
+dev_exploratory,M50,DLinear,2.87,1.1,5.587323896742026
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.65,0.9,5.367221110233411
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.65,1.03,5.606270365877158
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.65,1.1,5.746536077911783
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.71,0.9,5.145573570458524
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.71,1.03,5.349585380270428
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.71,1.1,5.457381157781753
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.87,0.9,4.474453834650583
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.87,1.03,4.526477396467568
+dev_exploratory,M50,FAC-GAN (Choice 2: RF Prior),2.87,1.1,4.529649622789805
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,0.9,5.435087736523529
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.03,5.680486689365557
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.1,5.809787424004384
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,0.9,5.205486292003358
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.03,5.3982817133779815
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.1,5.484760754500499
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,0.9,4.499672287583983
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.03,4.498310932208657
+dev_exploratory,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.1,4.467268523025655
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,0.9,5.3071851210653085
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.03,5.5437036535592945
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.1,5.682174534085626
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,0.9,5.080351827472365
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.03,5.2811630707108295
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.1,5.388369463679466
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,0.9,4.418511140584887
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.03,4.478048225290179
+dev_exploratory,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.1,4.470470531611156
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.65,0.9,5.6723804459199005
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.65,1.03,5.8976415553497485
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.65,1.1,5.999126598052021
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.71,0.9,5.412864674677008
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.71,1.03,5.561662494682387
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.71,1.1,5.622438263777827
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.87,0.9,4.613074859619282
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.87,1.03,4.577845384773009
+dev_exploratory,M50,FAC-GAN (w/o Adv Loss),2.87,1.1,4.539791013610825
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.65,0.9,5.228272575498252
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.65,1.03,5.416938990590671
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.65,1.1,5.527600506401196
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.71,0.9,4.955176583487361
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.71,1.03,5.107820400989818
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.71,1.1,5.190793647880559
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.87,0.9,4.258212403762084
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.87,1.03,4.247863386121972
+dev_exploratory,M50,FAC-GAN (w/o Dilation),2.87,1.1,4.223764889224663
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.65,0.9,5.640576073463722
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.65,1.03,5.931219860513753
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.65,1.1,6.089580258542721
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.71,0.9,5.38506043388433
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.71,1.03,5.621965850157631
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.71,1.1,5.7328274603847325
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.87,0.9,4.701343620464014
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.87,1.03,4.651472982390496
+dev_exploratory,M50,FAC-GAN (w/o Grad Loss),2.87,1.1,4.576446835939977
+dev_exploratory,M50,GAN,2.65,0.9,4.733600551290033
+dev_exploratory,M50,GAN,2.65,1.03,4.90455245410116
+dev_exploratory,M50,GAN,2.65,1.1,4.989683474893681
+dev_exploratory,M50,GAN,2.71,0.9,4.487908194519439
+dev_exploratory,M50,GAN,2.71,1.03,4.609229129938899
+dev_exploratory,M50,GAN,2.71,1.1,4.667849584600566
+dev_exploratory,M50,GAN,2.87,0.9,3.830474688943987
+dev_exploratory,M50,GAN,2.87,1.03,3.8405361894696206
+dev_exploratory,M50,GAN,2.87,1.1,3.8289001919022088
+dev_exploratory,M50,Informer,2.65,0.9,5.578556527450191
+dev_exploratory,M50,Informer,2.65,1.03,5.814466917947648
+dev_exploratory,M50,Informer,2.65,1.1,5.936533969704946
+dev_exploratory,M50,Informer,2.71,0.9,5.3116264312667845
+dev_exploratory,M50,Informer,2.71,1.03,5.4905212347267485
+dev_exploratory,M50,Informer,2.71,1.1,5.569567649642602
+dev_exploratory,M50,Informer,2.87,0.9,4.569561468539518
+dev_exploratory,M50,Informer,2.87,1.03,4.549307217511278
+dev_exploratory,M50,Informer,2.87,1.1,4.50424847134898
+dev_exploratory,M50,LSTM,2.65,0.9,5.7198804926134414
+dev_exploratory,M50,LSTM,2.65,1.03,5.914996287910194
+dev_exploratory,M50,LSTM,2.65,1.1,6.030479723586199
+dev_exploratory,M50,LSTM,2.71,0.9,5.500955311820686
+dev_exploratory,M50,LSTM,2.71,1.03,5.666454235934859
+dev_exploratory,M50,LSTM,2.71,1.1,5.7574402424294515
+dev_exploratory,M50,LSTM,2.87,0.9,4.783778766533647
+dev_exploratory,M50,LSTM,2.87,1.03,4.821635565152644
+dev_exploratory,M50,LSTM,2.87,1.1,4.828206075381326
+dev_exploratory,M50,PatchTST,2.65,0.9,6.587362218459411
+dev_exploratory,M50,PatchTST,2.65,1.03,6.92952290803723
+dev_exploratory,M50,PatchTST,2.65,1.1,7.07640387412153
+dev_exploratory,M50,PatchTST,2.71,0.9,6.289470702156154
+dev_exploratory,M50,PatchTST,2.71,1.03,6.52671776387462
+dev_exploratory,M50,PatchTST,2.71,1.1,6.585082552123817
+dev_exploratory,M50,PatchTST,2.87,0.9,5.40210176730149
+dev_exploratory,M50,PatchTST,2.87,1.03,5.365603439545222
+dev_exploratory,M50,PatchTST,2.87,1.1,5.307187242314228
+dev_exploratory,M50,TimesNet,2.65,0.9,6.073831631976205
+dev_exploratory,M50,TimesNet,2.65,1.03,6.381025317023541
+dev_exploratory,M50,TimesNet,2.65,1.1,6.531353638521404
+dev_exploratory,M50,TimesNet,2.71,0.9,5.848716822484198
+dev_exploratory,M50,TimesNet,2.71,1.03,6.08316742067562
+dev_exploratory,M50,TimesNet,2.71,1.1,6.187707239169681
+dev_exploratory,M50,TimesNet,2.87,0.9,5.11215864456779
+dev_exploratory,M50,TimesNet,2.87,1.03,5.133909178054558
+dev_exploratory,M50,TimesNet,2.87,1.1,5.109085543961429
+dev_exploratory,M50,Transformer,2.65,0.9,5.80988056783948
+dev_exploratory,M50,Transformer,2.65,1.03,6.074254560417591
+dev_exploratory,M50,Transformer,2.65,1.1,6.197688361702314
+dev_exploratory,M50,Transformer,2.71,0.9,5.536099017363828
+dev_exploratory,M50,Transformer,2.71,1.03,5.72205328495237
+dev_exploratory,M50,Transformer,2.71,1.1,5.7802148403526274
+dev_exploratory,M50,Transformer,2.87,0.9,4.743238913604422
+dev_exploratory,M50,Transformer,2.87,1.03,4.660264740469962
+dev_exploratory,M50,Transformer,2.87,1.1,4.596508924354931
+sealed_untouched_test,M100,Autoformer,2.65,0.9,9.390340996526124
+sealed_untouched_test,M100,Autoformer,2.65,1.03,10.049718150976746
+sealed_untouched_test,M100,Autoformer,2.65,1.1,10.426633793629442
+sealed_untouched_test,M100,Autoformer,2.71,0.9,9.043102516334711
+sealed_untouched_test,M100,Autoformer,2.71,1.03,9.620002248608422
+sealed_untouched_test,M100,Autoformer,2.71,1.1,9.957082389383341
+sealed_untouched_test,M100,Autoformer,2.87,0.9,8.145381491129971
+sealed_untouched_test,M100,Autoformer,2.87,1.03,8.559533925878402
+sealed_untouched_test,M100,Autoformer,2.87,1.1,8.755518816706886
+sealed_untouched_test,M100,BiLSTM,2.65,0.9,5.450308678958823
+sealed_untouched_test,M100,BiLSTM,2.65,1.03,5.839066551071001
+sealed_untouched_test,M100,BiLSTM,2.65,1.1,6.073496700796657
+sealed_untouched_test,M100,BiLSTM,2.71,0.9,5.251648423606229
+sealed_untouched_test,M100,BiLSTM,2.71,1.03,5.607874743305457
+sealed_untouched_test,M100,BiLSTM,2.71,1.1,5.823346209543191
+sealed_untouched_test,M100,BiLSTM,2.87,0.9,4.766028574667903
+sealed_untouched_test,M100,BiLSTM,2.87,1.03,4.992131424886981
+sealed_untouched_test,M100,BiLSTM,2.87,1.1,5.105710804223747
+sealed_untouched_test,M100,DLinear,2.65,0.9,7.261950558232984
+sealed_untouched_test,M100,DLinear,2.65,1.03,7.772352293653633
+sealed_untouched_test,M100,DLinear,2.65,1.1,8.066228788900686
+sealed_untouched_test,M100,DLinear,2.71,0.9,6.993472310032432
+sealed_untouched_test,M100,DLinear,2.71,1.03,7.442583043292027
+sealed_untouched_test,M100,DLinear,2.71,1.1,7.711772149699238
+sealed_untouched_test,M100,DLinear,2.87,0.9,6.308380720702306
+sealed_untouched_test,M100,DLinear,2.87,1.03,6.65053658113667
+sealed_untouched_test,M100,DLinear,2.87,1.1,6.840211102555232
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.65,0.9,5.4897476891990795
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.65,1.03,5.902705412938378
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.65,1.1,6.150034605127452
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.71,0.9,5.298922386769892
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.71,1.03,5.67732564928599
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.71,1.1,5.883189139212844
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.87,0.9,4.815261568927102
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.87,1.03,4.99499389939054
+sealed_untouched_test,M100,FAC-GAN (Choice 2: RF Prior),2.87,1.1,5.061892502866502
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,0.9,5.79494832330296
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.03,6.144838230468848
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.1,6.340744264667595
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,0.9,5.555432216306129
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.03,5.849980051710508
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.1,6.004437277481031
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,0.9,4.916929921514512
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.03,5.016154759912492
+sealed_untouched_test,M100,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.1,5.0179967758426045
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,0.9,5.187876553529852
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.03,5.561817550015853
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.1,5.781081977231805
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,0.9,5.000121352408639
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.03,5.336645172817613
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.1,5.516651499379756
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,0.9,4.516656784237503
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.03,4.683415753598111
+sealed_untouched_test,M100,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.1,4.765873504745891
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.65,0.9,5.82413487174241
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.65,1.03,6.203963741950865
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.65,1.1,6.410622556067143
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.71,0.9,5.598359859596283
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.71,1.03,5.9148269566058
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.71,1.1,6.084900619043715
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.87,0.9,4.981826004633815
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.87,1.03,5.118685350779732
+sealed_untouched_test,M100,FAC-GAN (w/o Adv Loss),2.87,1.1,5.151167238005
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.65,0.9,5.596346299057078
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.65,1.03,5.931977376772711
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.65,1.1,6.085874403734323
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.71,0.9,5.370506943404157
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.71,1.03,5.613420348609971
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.71,1.1,5.734856708955917
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.87,0.9,4.697390749670461
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.87,1.03,4.762550594334101
+sealed_untouched_test,M100,FAC-GAN (w/o Dilation),2.87,1.1,4.742421128987249
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.65,0.9,6.311700857094072
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.65,1.03,6.7408605440868605
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.65,1.1,6.977882121924456
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.71,0.9,6.07318325733169
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.71,1.03,6.438201628864224
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.71,1.1,6.628914293051757
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.87,0.9,5.426612879832404
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.87,1.03,5.5715400926793945
+sealed_untouched_test,M100,FAC-GAN (w/o Grad Loss),2.87,1.1,5.5971264433738295
+sealed_untouched_test,M100,GAN,2.65,0.9,5.5590697020173545
+sealed_untouched_test,M100,GAN,2.65,1.03,5.960758401384878
+sealed_untouched_test,M100,GAN,2.65,1.1,6.200300504685007
+sealed_untouched_test,M100,GAN,2.71,0.9,5.3585224272315894
+sealed_untouched_test,M100,GAN,2.71,1.03,5.723394575120328
+sealed_untouched_test,M100,GAN,2.71,1.1,5.924739369298516
+sealed_untouched_test,M100,GAN,2.87,0.9,4.849340663731123
+sealed_untouched_test,M100,GAN,2.87,1.03,5.031514374631572
+sealed_untouched_test,M100,GAN,2.87,1.1,5.097746066355719
+sealed_untouched_test,M100,Informer,2.65,0.9,5.728955702478565
+sealed_untouched_test,M100,Informer,2.65,1.03,6.153448983757269
+sealed_untouched_test,M100,Informer,2.65,1.1,6.413263197246771
+sealed_untouched_test,M100,Informer,2.71,0.9,5.525836811630696
+sealed_untouched_test,M100,Informer,2.71,1.03,5.920940102805567
+sealed_untouched_test,M100,Informer,2.71,1.1,6.146144933300382
+sealed_untouched_test,M100,Informer,2.87,0.9,5.030125984746558
+sealed_untouched_test,M100,Informer,2.87,1.03,5.2215809185970254
+sealed_untouched_test,M100,Informer,2.87,1.1,5.29310357106317
+sealed_untouched_test,M100,LSTM,2.65,0.9,5.470156622575806
+sealed_untouched_test,M100,LSTM,2.65,1.03,5.847425137654868
+sealed_untouched_test,M100,LSTM,2.65,1.1,6.069412150108052
+sealed_untouched_test,M100,LSTM,2.71,0.9,5.266374756671154
+sealed_untouched_test,M100,LSTM,2.71,1.03,5.603182740323089
+sealed_untouched_test,M100,LSTM,2.71,1.1,5.7887957233397085
+sealed_untouched_test,M100,LSTM,2.87,0.9,4.7398219017066765
+sealed_untouched_test,M100,LSTM,2.87,1.03,4.903188309328253
+sealed_untouched_test,M100,LSTM,2.87,1.1,4.965601460669092
+sealed_untouched_test,M100,PatchTST,2.65,0.9,6.941645990281664
+sealed_untouched_test,M100,PatchTST,2.65,1.03,7.432052416887496
+sealed_untouched_test,M100,PatchTST,2.65,1.1,7.718035078485247
+sealed_untouched_test,M100,PatchTST,2.71,0.9,6.687322695354736
+sealed_untouched_test,M100,PatchTST,2.71,1.03,7.123370488548758
+sealed_untouched_test,M100,PatchTST,2.71,1.1,7.388854689474106
+sealed_untouched_test,M100,PatchTST,2.87,0.9,6.045455720868394
+sealed_untouched_test,M100,PatchTST,2.87,1.03,6.358111032148022
+sealed_untouched_test,M100,PatchTST,2.87,1.1,6.507011304750241
+sealed_untouched_test,M100,TimesNet,2.65,0.9,6.0247746433811145
+sealed_untouched_test,M100,TimesNet,2.65,1.03,6.473792423000834
+sealed_untouched_test,M100,TimesNet,2.65,1.1,6.742043460670849
+sealed_untouched_test,M100,TimesNet,2.71,0.9,5.815359287712866
+sealed_untouched_test,M100,TimesNet,2.71,1.03,6.225772947484648
+sealed_untouched_test,M100,TimesNet,2.71,1.1,6.457978803359981
+sealed_untouched_test,M100,TimesNet,2.87,0.9,5.285227618217131
+sealed_untouched_test,M100,TimesNet,2.87,1.03,5.4892393478378905
+sealed_untouched_test,M100,TimesNet,2.87,1.1,5.5661485548917256
+sealed_untouched_test,M100,Transformer,2.65,0.9,7.001997638148428
+sealed_untouched_test,M100,Transformer,2.65,1.03,7.531631614935444
+sealed_untouched_test,M100,Transformer,2.65,1.1,7.851582517039979
+sealed_untouched_test,M100,Transformer,2.71,0.9,6.757747790441098
+sealed_untouched_test,M100,Transformer,2.71,1.03,7.246621586992147
+sealed_untouched_test,M100,Transformer,2.71,1.1,7.523998509981942
+sealed_untouched_test,M100,Transformer,2.87,0.9,6.155371392735167
+sealed_untouched_test,M100,Transformer,2.87,1.03,6.4342604465685795
+sealed_untouched_test,M100,Transformer,2.87,1.1,6.556107355870982
+sealed_untouched_test,M50,Autoformer,2.65,0.9,8.056686403057002
+sealed_untouched_test,M50,Autoformer,2.65,1.03,8.700550717816537
+sealed_untouched_test,M50,Autoformer,2.65,1.1,9.089683067892206
+sealed_untouched_test,M50,Autoformer,2.71,0.9,7.788837355963215
+sealed_untouched_test,M50,Autoformer,2.71,1.03,8.386101184649071
+sealed_untouched_test,M50,Autoformer,2.71,1.1,8.74338661672499
+sealed_untouched_test,M50,Autoformer,2.87,0.9,7.146117592606966
+sealed_untouched_test,M50,Autoformer,2.87,1.03,7.618513220098978
+sealed_untouched_test,M50,Autoformer,2.87,1.1,7.864537476590458
+sealed_untouched_test,M50,BiLSTM,2.65,0.9,5.805454638858698
+sealed_untouched_test,M50,BiLSTM,2.65,1.03,6.2693959020785055
+sealed_untouched_test,M50,BiLSTM,2.65,1.1,6.550933394051678
+sealed_untouched_test,M50,BiLSTM,2.71,0.9,5.612421812754475
+sealed_untouched_test,M50,BiLSTM,2.71,1.03,6.0439447741084305
+sealed_untouched_test,M50,BiLSTM,2.71,1.1,6.298249823021509
+sealed_untouched_test,M50,BiLSTM,2.87,0.9,5.1481228303674
+sealed_untouched_test,M50,BiLSTM,2.87,1.03,5.461483718735183
+sealed_untouched_test,M50,BiLSTM,2.87,1.1,5.6194688382154485
+sealed_untouched_test,M50,DLinear,2.65,0.9,7.453557374086006
+sealed_untouched_test,M50,DLinear,2.65,1.03,8.049087461254455
+sealed_untouched_test,M50,DLinear,2.65,1.1,8.410168141463181
+sealed_untouched_test,M50,DLinear,2.71,0.9,7.205710438316559
+sealed_untouched_test,M50,DLinear,2.71,1.03,7.7592615344184885
+sealed_untouched_test,M50,DLinear,2.71,1.1,8.09189483515725
+sealed_untouched_test,M50,DLinear,2.87,0.9,6.6136097813421575
+sealed_untouched_test,M50,DLinear,2.87,1.03,7.056394089275345
+sealed_untouched_test,M50,DLinear,2.87,1.1,7.3052314406355645
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.65,0.9,6.142850936494982
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.65,1.03,6.634165317437946
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.65,1.1,6.932237956641199
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.71,0.9,5.938729451189151
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.71,1.03,6.395630233807229
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.71,1.1,6.660536488251644
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.87,0.9,5.444533946390164
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.87,1.03,5.728064950705057
+sealed_untouched_test,M50,FAC-GAN (Choice 2: RF Prior),2.87,1.1,5.826715101709585
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,0.9,6.090049104378302
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.03,6.515191280931177
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.65,1.1,6.760475961804314
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,0.9,5.861733101885436
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.03,6.235109618873787
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.71,1.1,6.439852540919832
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,0.9,5.267502644579489
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.03,5.422294970161438
+sealed_untouched_test,M50,FAC-GAN (Primary: Clean DeepSeek 6-Well Prior),2.87,1.1,5.401132449485216
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,0.9,5.59063358039585
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.03,6.037302705615282
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.65,1.1,6.306801811578492
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,0.9,5.404718973276304
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.03,5.818566781969895
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.71,1.1,6.062421069989689
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,0.9,4.955418202480157
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.03,5.256614975160786
+sealed_untouched_test,M50,FAC-GAN (Stage-1 Ablation: Fm-Bayes Prior),2.87,1.1,5.383551528629934
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.65,0.9,5.997015043086054
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.65,1.03,6.448624282315632
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.65,1.1,6.697058157683891
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.71,0.9,5.789974698141153
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.71,1.03,6.17680957124979
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.71,1.1,6.3934576206122955
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.87,0.9,5.228124550009954
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.87,1.03,5.455889313622206
+sealed_untouched_test,M50,FAC-GAN (w/o Adv Loss),2.87,1.1,5.500965402519089
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.65,0.9,6.049722299453375
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.65,1.03,6.486889081906743
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.65,1.1,6.707373062368157
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.71,0.9,5.835261164881905
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.71,1.03,6.184931542510261
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.71,1.1,6.374854865317313
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.87,0.9,5.2144218837038085
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.87,1.03,5.370812296201517
+sealed_untouched_test,M50,FAC-GAN (w/o Dilation),2.87,1.1,5.355306924642397
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.65,0.9,6.261369298556917
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.65,1.03,6.748248084103601
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.65,1.1,7.019888891168076
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.71,0.9,6.049763211728577
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.71,1.03,6.474709641146976
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.71,1.1,6.700980338894706
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.87,0.9,5.479870170804429
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.87,1.03,5.680021198238764
+sealed_untouched_test,M50,FAC-GAN (w/o Grad Loss),2.87,1.1,5.669701981808516
+sealed_untouched_test,M50,GAN,2.65,0.9,6.443311537052406
+sealed_untouched_test,M50,GAN,2.65,1.03,6.958557509636385
+sealed_untouched_test,M50,GAN,2.65,1.1,7.2704691664766985
+sealed_untouched_test,M50,GAN,2.71,0.9,6.229179675313587
+sealed_untouched_test,M50,GAN,2.71,1.03,6.7074017142531215
+sealed_untouched_test,M50,GAN,2.71,1.1,6.97264979542956
+sealed_untouched_test,M50,GAN,2.87,0.9,5.700421397667622
+sealed_untouched_test,M50,GAN,2.87,1.03,5.978778456961825
+sealed_untouched_test,M50,GAN,2.87,1.1,6.081768118594166
+sealed_untouched_test,M50,Informer,2.65,0.9,6.736499185295802
+sealed_untouched_test,M50,Informer,2.65,1.03,7.274758136037354
+sealed_untouched_test,M50,Informer,2.65,1.1,7.600313207861347
+sealed_untouched_test,M50,Informer,2.71,0.9,6.512503087284495
+sealed_untouched_test,M50,Informer,2.71,1.03,7.0119372180587325
+sealed_untouched_test,M50,Informer,2.71,1.1,7.302848406286818
+sealed_untouched_test,M50,Informer,2.87,0.9,5.969613995677271
+sealed_untouched_test,M50,Informer,2.87,1.03,6.290724673809581
+sealed_untouched_test,M50,Informer,2.87,1.1,6.408780457963611
+sealed_untouched_test,M50,LSTM,2.65,0.9,5.905587752147255
+sealed_untouched_test,M50,LSTM,2.65,1.03,6.376636933599411
+sealed_untouched_test,M50,LSTM,2.65,1.1,6.661611290687649
+sealed_untouched_test,M50,LSTM,2.71,0.9,5.708973498598241
+sealed_untouched_test,M50,LSTM,2.71,1.03,6.145792064158987
+sealed_untouched_test,M50,LSTM,2.71,1.1,6.388484718636717
+sealed_untouched_test,M50,LSTM,2.87,0.9,5.223178160138644
+sealed_untouched_test,M50,LSTM,2.87,1.03,5.467650269167233
+sealed_untouched_test,M50,LSTM,2.87,1.1,5.537742760427156
+sealed_untouched_test,M50,PatchTST,2.65,0.9,7.674855173452457
+sealed_untouched_test,M50,PatchTST,2.65,1.03,8.288688741200474
+sealed_untouched_test,M50,PatchTST,2.65,1.1,8.661210590227533
+sealed_untouched_test,M50,PatchTST,2.71,0.9,7.419822060082251
+sealed_untouched_test,M50,PatchTST,2.71,1.03,7.990910918611849
+sealed_untouched_test,M50,PatchTST,2.71,1.1,8.336266979647753
+sealed_untouched_test,M50,PatchTST,2.87,0.9,6.812994507745012
+sealed_untouched_test,M50,PatchTST,2.87,1.03,7.290634123023455
+sealed_untouched_test,M50,PatchTST,2.87,1.1,7.50588430323838
+sealed_untouched_test,M50,TimesNet,2.65,0.9,7.00534388077474
+sealed_untouched_test,M50,TimesNet,2.65,1.03,7.56653480164338
+sealed_untouched_test,M50,TimesNet,2.65,1.1,7.9011144008154695
+sealed_untouched_test,M50,TimesNet,2.71,0.9,6.77542129847474
+sealed_untouched_test,M50,TimesNet,2.71,1.03,7.291542552966959
+sealed_untouched_test,M50,TimesNet,2.71,1.1,7.575501423821337
+sealed_untouched_test,M50,TimesNet,2.87,0.9,6.193490576521832
+sealed_untouched_test,M50,TimesNet,2.87,1.03,6.502564438308766
+sealed_untouched_test,M50,TimesNet,2.87,1.1,6.619628921770678
+sealed_untouched_test,M50,Transformer,2.65,0.9,7.98296107395894
+sealed_untouched_test,M50,Transformer,2.65,1.03,8.62200035025881
+sealed_untouched_test,M50,Transformer,2.65,1.1,9.00921302998223
+sealed_untouched_test,M50,Transformer,2.71,0.9,7.717863640605797
+sealed_untouched_test,M50,Transformer,2.71,1.03,8.31186899948432
+sealed_untouched_test,M50,Transformer,2.71,1.1,8.660761084374009
+sealed_untouched_test,M50,Transformer,2.87,0.9,7.079284026920867
+sealed_untouched_test,M50,Transformer,2.87,1.03,7.4860199940020955
+sealed_untouched_test,M50,Transformer,2.87,1.1,7.643156119621719
